@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ciggarate_Pack" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#B71C1C</item>
+        <item name="colorPrimaryDark">#7F0000</item>
+        <item name="colorAccent">#FFD700</item>
+        <item name="android:statusBarColor">#7F0000</item>
+        <item name="android:windowBackground">#B71C1C</item>
+    </style>
+</resources>
